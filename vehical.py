@@ -22,7 +22,7 @@ while True:
         print("Available Slots:", parking_slots - len(parked_vehicles))
 
     elif choice == 3:
-        print("Thank you")
+        print("Wel come" )
         break
 
     else:
